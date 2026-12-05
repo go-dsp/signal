@@ -1,12 +1,12 @@
-github.com/go-fft/fft v0.52.0 h1:kXaV/dLheOql3c6VTfJYV6aOR6MUxwisxktCqtAVqKk=
-github.com/go-fft/fft v0.52.0/go.mod h1:XzZFr/AUmUeN3t9n3Z5ROg94oXNUTv4HvQC6sq7DBUE=
+github.com/go-fft/fft v0.53.0 h1:hxxA75M+EUd9J0M4gUFaNr02YwmJ9hl6f9nIFxuS2BU=
+github.com/go-fft/fft v0.53.0/go.mod h1:XzZFr/AUmUeN3t9n3Z5ROg94oXNUTv4HvQC6sq7DBUE=
 github.com/go-fleettools/fleettools v0.81.0 h1:UnMflmNw5b82Z+7Ums7UVaW5RrGuACCVmSwytwT1hxw=
 github.com/go-fleettools/fleettools v0.81.0/go.mod h1:y/o3p2HZAvto9J5G5gtPxhN45zgvaYFAXCY9RCK/lQw=
 github.com/go-numerics/special v0.23.1 h1:KfW60Zd98XJ4kWv4soxG8RX4YN3ztlKXXFL6Wb7kb6k=
 github.com/go-numerics/special v0.23.1/go.mod h1:P8PzeWPXgcceozc0BhS+rauVmn6bwXQIJF3du6Yq9PQ=
 github.com/go-scikit/refbench v0.4.1 h1:aqij6OTpP+yrLClggS7eRRyggW0zEgjhlwfzGhcP5BI=
 github.com/go-scikit/refbench v0.4.1/go.mod h1:PhJxvLwXiQeKLP2f5ndcb9k5k4PTvU1rSFJ/MKRCrU0=
-github.com/go-simd/floats v0.44.0 h1:b7ughhWiiKUSKnTp9ygpGJbiA/VThMOIhqGQlkgXMJo=
-github.com/go-simd/floats v0.44.0/go.mod h1:Aq5a6oY5pUqm9Hpi+iV2nrNmaaUb0rwHvUHIerXWSvA=
+github.com/go-simd/floats v0.44.1 h1:Sy5m1/Q9bfIXOEAfOZef4egfLNAymvVUkqJXCtYV5k4=
+github.com/go-simd/floats v0.44.1/go.mod h1:Aq5a6oY5pUqm9Hpi+iV2nrNmaaUb0rwHvUHIerXWSvA=
 golang.org/x/sys v0.49.0 h1:XbzkgYJHdqh/8m2Uu0W/dQv8nktxx4BFHp1M0gROTXA=
 golang.org/x/sys v0.49.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
